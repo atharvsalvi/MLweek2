@@ -1,0 +1,11 @@
+CustomerID,Total_Bill,Tip,Smoker,Gender,Day,Time,Party_Size
+1,25.5,3.5,No,Male,Sun,Dinner,2
+2,45.2,7.0,Yes,Female,Sat,Dinner,3
+3,15.3,2.0,No,Female,Sun,Lunch,2
+4,32.6,4.5,No,Male,Fri,Dinner,4
+5,22.8,3.0,Yes,Female,Sun,Lunch,2
+6,18.9,2.5,Yes,Male,Sat,Dinner,2
+7,41.5,6.5,No,Male,Sat,Dinner,3
+8,28.4,3.8,No,Female,Sun,Lunch,2
+9,33.1,4.0,Yes,Male,Fri,Dinner,4
+10,19.6,2.7,Yes,Female,Sat,Lunch,1
